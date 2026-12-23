@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy | NEBULA WORKS</title>
+<style>
+body {
+    background: #0b0b14;
+    color: #e4e4ef;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    max-width: 850px;
+    margin: 60px auto;
+    padding: 25px;
+}
+h1 { color: #a78bfa; }
+h2 { color: #c4b5fd; }
+a { color: #a78bfa; }
+footer { margin-top: 40px; color: #9292a5; }
+</style>
+</head>
+<body>
+
+<h1>NEBULA WORKS</h1>
+<h2>Privacy Policy</h2>
+<p>Last updated: December 23, 2026</p>
+
+<h2>1. Introduction</h2>
+<p>This Privacy Policy describes how NEBULA WORKS processes personal information when users interact with its Discord bot and customer support services.</p>
+
+<h2>2. Information Processed</h2>
+<p>Depending on the features used, the bot may process:</p>
+<ul>
+<li>Discord user IDs and usernames.</li>
+<li>Discord server and channel identifiers.</li>
+<li>Commands and interactions with the bot.</li>
+<li>Support ticket messages.</li>
+<li>Product inquiries and custom kit requests.</li>
+</ul>
+
+<h2>3. Purpose of Processing</h2>
+<p>Information is processed to operate the bot, provide customer support, manage tickets, respond to product inquiries, maintain security and prevent abuse.</p>
+
+<h2>4. Legal Basis</h2>
+<p>Where the GDPR applies, personal information may be processed as necessary to provide requested services, comply with legal obligations or pursue legitimate interests in maintaining and securing the service, subject to applicable user rights.</p>
+
+<h2>5. Artificial Intelligence</h2>
+<p>NEBULA WORKS uses OpenAI to generate automated support responses. Relevant ticket messages and conversation context may be transmitted to OpenAI for processing.</p>
+<p>Users should avoid submitting passwords, authentication tokens, payment card information or other sensitive personal information in support tickets.</p>
+<p>For additional information, see the
+<a href="https://openai.com/policies/privacy-policy/">
+OpenAI Privacy Policy</a>.</p>
+
+<h2>6. Data Retention</h2>
+<p>Retention periods for bot logs and support ticket records are currently being assessed. Users may contact NEBULA WORKS to request information about the retention or deletion of their personal data.</p>
+
+<h2>7. Third-Party Services</h2>
+<p>NEBULA WORKS operates through Discord and uses OpenAI for automated assistance. These services may process information under their respective policies and contractual arrangements.</p>
+<p>See the
+<a href="https://discord.com/privacy">Discord Privacy Policy</a>.</p>
+
+<h2>8. International Data Transfers</h2>
+<p>Third-party service providers may process information outside the European Economic Area. Applicable transfer requirements and safeguards must be respected.</p>
+
+<h2>9. Your Rights</h2>
+<p>Subject to applicable law, users may request access, correction, deletion, restriction or portability of their personal information, object to processing and lodge a complaint with a competent data protection authority.</p>
+
+<h2>10. Children's Privacy</h2>
+<p>The bot is intended for users who meet Discord's applicable minimum age requirements.</p>
+
+<h2>11. Changes to This Policy</h2>
+<p>This policy may be updated to reflect changes to the bot, its data processing practices or legal requirements.</p>
+
+<h2>12. Contact</h2>
+<p>For privacy inquiries and personal data requests, contact NEBULA WORKS at:
+<a href="mailto:nebulaworks915@gmail.com">
+nebulaworks915@gmail.com</a>.</p>
+
+<footer>&copy; 2026 NEBULA WORKS.</footer>
+
+</body>
+</html>
